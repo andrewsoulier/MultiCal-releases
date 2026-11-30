@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>MultiCal</title>
+    <language>en</language>
+    <item>
+      <title>MultiCal 0.1.1</title>
+      <pubDate>Mon, 30 Nov 2026 22:44:58 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First auto-updating release. Stay on top when inactive; Inactive-over-another-window look; Interface Text color/size/opacity; full-range interface shadow scale and distance; event notes and Google Meet join links in event details; narrower working-location click area; no stray blue focus rings.</p>]]></description>
+      <enclosure url="https://github.com/andrewsoulier/MultiCal-releases/releases/download/v0.1.1/MultiCal-0.1.1.zip" type="application/octet-stream" sparkle:edSignature="WVf8QodT5CvmG7Wv0zAizglB9h4rkkdJ5mRoarndMadx3qQm96D5YBC7JHF50aK0/NKqSDyAzuIqyQ74PmGtAA==" length="3578094"/>
+    </item>
+  </channel>
+</rss>
